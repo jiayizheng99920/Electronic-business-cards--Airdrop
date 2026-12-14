@@ -1,0 +1,27 @@
+{
+  "name": "Your Name",
+  "role": "Independent designer & maker",
+  "bio": "I make digital things that invite people to touch, explore, and play.",
+  "email": "hello@example.com",
+  "links": [],
+  "projects": [
+    {
+      "title": "Light studies",
+      "description": "An exploration of how light, color, and translucent materials change with the viewer’s angle.",
+      "shape": "knot",
+      "color": "#b8ffe5"
+    },
+    {
+      "title": "Field notes",
+      "description": "A visual journal for collecting observations and turning them into small design experiments.",
+      "shape": "gem",
+      "color": "#d4b7ff"
+    },
+    {
+      "title": "Objects in motion",
+      "description": "A collection of playful objects that change their silhouette as they move.",
+      "shape": "rings",
+      "color": "#ffc39d"
+    }
+  ]
+}

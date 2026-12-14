@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#11191d">
+    <title>Prism Card · Portfolio template</title>
+    <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+    <main class="card">
+        <header class="bar">
+            <a class="brand" href="./">PRISM CARD</a>
+            <div class="actions">
+                <a class="pill" href="#contact">Contact</a>
+                <button class="pill share" type="button">Share card <span aria-hidden="true">↗</span></button>
+            </div>
+        </header>
+        <div class="composition">
+            <div class="profile">
+                <h1 id="name"></h1>
+                <p id="role" class="role"></p>
+                <p id="bio" class="bio"></p>
+                <section aria-labelledby="work-title">
+                    <h2 id="work-title">Selected work</h2>
+                    <div id="projects" class="projects"></div>
+                </section>
+            </div>
+            <div class="stage">
+                <div class="stage-surface" aria-hidden="true"><canvas></canvas></div>
+                <figure>
+                    <figcaption><span id="sculpture-name"></span><span>3D study</span></figcaption>
+                </figure>
+            </div>
+        </div>
+        <footer id="contact" class="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <a id="email"></a>
+            <div id="links"></div>
+        </footer>
+        <p class="status" role="status"></p>
+    </main>
+    <dialog aria-labelledby="project-title">
+        <form method="dialog"><button class="pill" aria-label="Close project">Close <span aria-hidden="true">×</span></button></form>
+        <h2 id="project-title"></h2>
+        <p id="project-description"></p>
+        <a id="project-link" class="pill" hidden>View project ↗</a>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
